@@ -17,3 +17,7 @@ Next, create a file that ends with the `.js` extension like `example.js`. Now, o
 The name of the file will be the name of your plugin. If your file name is `example.js` then your plugin name will be `example`. If file name is `backup-with-discord.js` then plugin name will be `Backup With Discord`.
 
 You can put any JavaScript file in the `kamipass-plugins` folder and it will be loaded as a plugin in the app. You can also load external plugins in this way.
+
+# Support and help
+
+Join my Discord server or message me to get help. You can find all of my links in this repository -> https://github.com/Axorax/socials
