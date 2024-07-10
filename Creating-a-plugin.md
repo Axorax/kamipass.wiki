@@ -18,6 +18,21 @@ The name of the file will be the name of your plugin. If your file name is `exam
 
 You can put any JavaScript file in the `kamipass-plugins` folder and it will be loaded as a plugin in the app. You can also load external plugins in this way.
 
+## Adding your plugin to the store
+
+After you are done creating a plugin, if you want to add it to the store so that it can be downloaded by any kamipass user, you need to make a pull request to this GitHub repository or send me your plugin in Discord or any other place (I'll make sure to add credits in the code).
+
+To make a pull request, first fork this repository, clone it onto your PC, open it with a text editor and then in the plugins folder in the root directory, create the plugin file with the `.js` extension and your plugin code. Remeber, the file name is the plugin's name as well.
+
+Now, in the file `index.json` under the plugins folder, modify the array and add an array to the main array that will have your plugin description and plugin name either the one that you named your file or the one with spaces and capital letters. The format is like this:
+
+```js
+[
+    "plugin name",
+    "plugin description"
+]
+```
+
 # Support and help
 
 Join my Discord server or message me to get help. You can find all of my links in this repository -> https://github.com/Axorax/socials
