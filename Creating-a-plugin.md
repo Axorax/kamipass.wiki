@@ -33,6 +33,8 @@ Now, in the file `index.json` under the plugins folder, modify the array and add
 ]
 ```
 
+Make sure to commit the changes and push it and then create a PR.
+
 # Support and help
 
 Join my Discord server or message me to get help. You can find all of my links in this repository -> https://github.com/Axorax/socials
