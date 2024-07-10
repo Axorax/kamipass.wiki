@@ -56,3 +56,14 @@ subtab: {
 notes: '.notes-editor',
 tabGroup: '.tab-group'
 ```
+
+Here's an example of a plugin with them:
+
+`example.js`
+```js
+console.log(s.tab.slider);
+
+k.onSave['example'] = () => {
+	console.log(s.notes.innerText);
+};
+```
