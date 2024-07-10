@@ -1,10 +1,10 @@
 # Core concepts
 
-## Language and tools
+## • Language and tools
 
 Plugins for kamipass use the JavaScript programming language. There are a few built-in APIs to make it easier to create plugins. You can also access the user's filesystem with the APIs. To make a plugin, all you need is the kamipass app and a text editor like VSCode.
 
-## How plugins work and what they can do
+## • How plugins work and what they can do
 
 A plugin is run once when the app loads. The user cannot manually trigger it to run. This approach allows plugins to basically do anything. If you want the user to be able to manually trigger it by something like a button, then you need to add it yourself which is pretty easy, you can use `k.addSetting()` for it which will be explained later. You can also trigger code to run when certain events occur like when the user logs in or saves something.
 
