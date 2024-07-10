@@ -14,4 +14,6 @@ To create and test/develop a plugin, make a folder called `kamipass-plugins` in 
 
 Next, create a file that ends with the `.js` extension like `example.js`. Now, open this file in your text editor of choice and modify it. You can reload the kamipass app and `example.js` will be a plugin that will get loaded. You need to reload the app everytime to make changes take effect.
 
+The name of the file will be the name of your plugin. If your file name is `example.js` then your plugin name will be `example`. If file name is `backup-with-discord.js` then plugin name will be `Backup With Discord`.
+
 You can put any JavaScript file in the `kamipass-plugins` folder and it will be loaded as a plugin in the app. You can also load external plugins in this way.
