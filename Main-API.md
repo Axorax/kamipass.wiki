@@ -17,6 +17,7 @@ k.sheetsDelay // Amount of time after which passwords will be saved after change
 k.verification // Data to verify password against
 k.filePath // Path for the configuration and data file
 k.pluginsPath // Path for the plugins folder
+k.basePath // Path to the directory of the executable file
 k.installedPlugins // Array of all installed plugins
 k.rows // Number of rows
 k.cols // Number of columns
