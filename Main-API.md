@@ -203,7 +203,7 @@ k.addShortcut(
 		title: 'Delete QR code image',
 		group: 'generate', // set to misc by default
 		preventDefault: false, // set to true by default
-		code: true // set to true by default (if false then it will only add that in the shortcuts tab)
+		onlyAdd: true // set to true by default (if false then it will only add that in the shortcuts tab)
 	},
 	() => {
 		if (k.tab == 'generate' && k.subtab == 'qr') {
